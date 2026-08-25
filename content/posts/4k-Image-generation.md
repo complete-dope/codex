@@ -65,9 +65,25 @@ paper : https://arxiv.org/pdf/2605.12013
 SD3 : 
 F = 8 , downscaling 
 C = 16, VAE channels are 16 
+Patch size : 2x2 
+Grid : (H/(F * patch_size) , W/(F * patch_size))
 The compression ratio essentially becomes something as : H x W x 3 to H/F x W/F x C so that is : `F x F x 3 / C` so this tells up how much compression is done from pixel space to latent space compression 
 
 Other papers that are doing same : 
 * SEGA (https://arxiv.org/pdf/2605.22668)
 * PixelRush (https://arxiv.org/pdf/2602.12769)
-  
+
+
+----
+1. Positional embedding
+2. VAE
+3. attention dilution
+
+Another important consideration that comes in play is the SEGA paper here :
+
+Another method that can be tried in this : 
+Upscale in latent using the LUA paper here and then using the 
+
+
+VAE methods that can be tried : 
+1. 
