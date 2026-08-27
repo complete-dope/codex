@@ -84,6 +84,14 @@ Another important consideration that comes in play is the SEGA paper here :
 Another method that can be tried in this : 
 Upscale in latent using the LUA paper here and then using the 
 
+So the possible VAE methods to try here :
+DA-VAE ( https://arxiv.org/html/2603.22125v1 ) 
+* This paper : DA-VAE, here they built something that tells us that the channels keep more information so we can reduce the spatial dimension and increase teh channel and get the same reconstructed images there
+
 
 VAE methods that can be tried : 
-1. 
+1. So VAE training doesnt depends on the 0
+
+
+
+
