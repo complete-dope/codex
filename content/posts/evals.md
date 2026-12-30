@@ -7,6 +7,11 @@ date: 2026-12-18
 
 # AI Model Evals: Study Notes
 
+Variance : variance of 2 models/ random variable always adds up , even if you subtract that here 
+* Var(X-Y) = Var(X) + Var(Y)  
+* Var(X+Y) = Var(X) + Var(Y)  
+
+
 ## 1. The starting question
 
 > Model A scores 82%, Model B scores 80%. Your manager says "ship A." What do you check first?
